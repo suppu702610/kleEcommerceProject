@@ -1,0 +1,72 @@
+/* id selector */
+#special{
+    color: red;
+    background-color: aqua;
+    font-size: 30px;
+}
+/* class */
+.rahul{
+    color: blueviolet;
+    background-color: azure;
+    font-size: 40px;
+}
+/* attribute */
+a[href="http://google.com"]{
+    font-size: 50px;
+    color: crimson;
+}
+/* universal */
+/* *{
+    margin: 0;
+    padding: 0;
+    background-color: darkgray;
+    border: 2px solid  black;
+} */
+/* combinator */
+/* descendent */
+/* div h3{
+    font-size: 30px;
+    color: blue;
+
+} */
+ /* way1 */
+ div section article h3{
+    font-size: 40px;
+    color: red;
+ }
+ /* pseudo class */
+ .box{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border: 2px solid black;
+ }
+ /* .box:hover{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width: 100px;
+    height: 100px;
+ } */
+  /* active */
+  .box:active{
+    background-color: blueviolet;
+    border: 10px solid red;
+    width: 100px;
+    height: 100px;
+  }
+  /* focus */
+  input[type="text"]{
+    background-color: rgb(8, 192, 24);
+    font-size: 50px;
+  }
+  input[type="text"]:focus{
+    background-color: red;
+  }
+  .container{
+    width: 250px;
+    height: 250px;
+    /* background-color:rgb(57, 59, 136) */
+    /* background-color: #2faf22; */
+    background-color: rgba(200, 225, 100, 0.5);
+  }
+  

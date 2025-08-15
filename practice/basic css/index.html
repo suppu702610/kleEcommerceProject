@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Practice Page</title>
+  <style>
+    /* 1. Text styles */
+    h1 {
+      color: navy;
+      font-size: 32px;
+      text-align: center;
+    }
+    p {
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    /* 2. Box and spacing */
+    .box {
+      width: 300px;
+      padding: 20px;
+      margin: 20px auto;
+      border: 2px solid black;
+      background-color: lightyellow;
+      box-sizing: border-box;
+    }
+
+    /* 3. Layout with flex */
+    .container {
+      display: flex;
+      justify-content: space-around;
+    }
+    .item {
+      width: 100px;
+      height: 100px;
+      background-color: lightblue;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 4. Hover effect with transition */
+    .button {
+      padding: 10px 20px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My CSS Playground</h1>
+
+  <p>This is a styled paragraph—explore fonts, sizes, and spacing!</p>
+
+  <div class="box">This box shows margin, padding, border, and background.</div>
+
+  <div class="container">
+    <div class="item">One</div>
+    <div class="item">Two</div>
+    <div class="item">Three</div>
+  </div>
+
+  <button class="button">Hover Me</button>
+
+</body>
+</html>
